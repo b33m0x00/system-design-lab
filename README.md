@@ -15,7 +15,21 @@ Main language is Python; a few designs where concurrency is the lesson use Go.
 
 | Design | Category | Key concepts | Language | Status |
 |---|---|---|---|---|
-| [url-shortener](designs/url-shortener) | Web | ID generation, redirects, read-heavy caching | Python | planned |
+| [url-shortener](designs/url-shortener) | Web | ID generation, redirects, read-heavy caching | Python | done |
+| [rate-limiter](designs/rate-limiter) | Limits | token bucket / sliding window, per-key counters | Go | todo |
+| [caching-strategies](designs/caching-strategies) | Memory | cache-aside, write-through, eviction, stampedes | Python | todo |
+| [pastebin](designs/pastebin) | Storage | blob storage, metadata DB, expiry | Python | todo |
+| [url-shortener-launch-day](designs/url-shortener-launch-day) | Load | traffic spikes, hot keys, capacity | Python | todo |
+| [news-feed](designs/news-feed) | Feed | fan-out on write vs read, celebrity problem | Python | todo |
+| [chat](designs/chat) | Realtime | WebSockets, ordering, offline delivery | Go | todo |
+| [notifications](designs/notifications) | Push | queues, dedup, scheduling, quiet hours | Python | todo |
+| [ticket-flash-sale](designs/ticket-flash-sale) | Spike | inventory locking, no overselling, queues | Python | todo |
+| [search-autocomplete](designs/search-autocomplete) | Search | trie / prefix index, top-k, per-keystroke latency | Python | todo |
+| [unique-ids](designs/unique-ids) | IDs | Snowflake-style ids, clock skew, no coordination | Python | todo |
+| [video-streaming](designs/video-streaming) | Media | transcoding, adaptive bitrate, CDN, chunked delivery | Python | todo |
+| [ride-sharing](designs/ride-sharing) | Geo | geospatial index, geohash/quadtree, location updates, matching | Go | todo |
+| [web-crawler](designs/web-crawler) | Crawl | frontier queue, politeness/robots, dedup, distributed fetch | Go | todo |
+| [payments](designs/payments) | Payments | idempotency keys, ledger, exactly-once, reconciliation | Python | todo |
 
 ## Layout
 
