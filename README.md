@@ -30,6 +30,13 @@ Main language is Python; a few designs where concurrency is the lesson use Go.
 | [ride-sharing](designs/ride-sharing) | Geo | geospatial index, geohash/quadtree, location updates, matching | Go | todo |
 | [web-crawler](designs/web-crawler) | Crawl | frontier queue, politeness/robots, dedup, distributed fetch | Go | todo |
 | [payments](designs/payments) | Payments | idempotency keys, ledger, exactly-once, reconciliation | Python | todo |
+| [metrics-pipeline](designs/metrics-pipeline) | Streams | time-series ingest, downsampling/rollups, hot vs cold storage, backpressure | Python | todo |
+| [sharding](designs/sharding) | Data | shard keys, consistent hashing, resharding, cross-shard queries | Python | todo |
+| [collaborative-docs](designs/collaborative-docs) | Sync | CRDT vs OT, conflict resolution, presence, WebSocket fan-out | Go | todo |
+| [game-leaderboard](designs/game-leaderboard) | Ranking | sorted sets (Redis ZSET), rank queries, percentile, sharded counters | Python | todo |
+| [multi-region](designs/multi-region) | Recovery | active-active vs active-passive, replication lag, RPO/RTO, failover | Python | todo |
+| [job-scheduler](designs/job-scheduler) | Scheduling | distributed queue, leases/visibility timeout, exactly-once-ish, retries/backoff | Go | todo |
+| [file-sync](designs/file-sync) | Sync | chunking/content-addressed storage, delta sync, conflict handling, metadata DB | Go | todo |
 
 ## Layout
 
